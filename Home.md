@@ -1,1 +1,3 @@
-[工作流程](https://github.com/ccq18/icom/wiki/%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%A8%8B)
+- 做到小规模集群部署
+- 开发环境部署
+- 生产环境部署
